@@ -1,0 +1,19 @@
+<div class="aiHomePage">
+    <div class="aiHomePageHeader">
+        新对话
+    </div>
+    <div class="aiHomePageContent">
+        <ng-container *ngFor="let item of aiResult">
+            <div class="aiResultInfo">{{ item }}</div>
+        </ng-container>
+    </div>
+    <div class="aiHomePageInput">
+        <input 
+        class="inputText"
+        type="text"
+        [placeholder]="'给AI发送信息'"
+        [(ngModel)]="aiInputValue"
+        (ngModelChange)="aiInputChange($event)"
+        >
+    </div>
+</div>
